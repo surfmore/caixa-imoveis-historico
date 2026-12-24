@@ -1,0 +1,1 @@
+{"versao": 1, "status": "erro", "inicio": "2026-12-24T00:19:00.155697-03:00", "fim": "2026-12-24T00:19:02.389451-03:00", "tipo_erro": "HTTPError", "erro": "HTTP Error 403: Forbidden", "workflow": "https://github.com/surfmore/caixa-imoveis-historico/actions/runs/51499231287", "registrado_em": "2026-12-24T00:19:02.389468-03:00"}
