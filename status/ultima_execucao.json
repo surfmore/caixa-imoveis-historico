@@ -1,10 +1,10 @@
 {
   "versao": 1,
   "status": "erro",
-  "inicio": "2026-12-26T04:08:13.839685-03:00",
-  "fim": "2026-12-26T04:08:16.904544-03:00",
+  "inicio": "2026-12-26T10:11:30.569666-03:00",
+  "fim": "2026-12-26T10:11:32.736695-03:00",
   "tipo_erro": "HTTPError",
   "erro": "HTTP Error 403: Forbidden",
-  "workflow": "https://github.com/surfmore/caixa-imoveis-historico/actions/runs/51913397438",
-  "registrado_em": "2026-12-26T04:08:16.904565-03:00"
+  "workflow": "https://github.com/surfmore/caixa-imoveis-historico/actions/runs/51952508479",
+  "registrado_em": "2026-12-26T10:11:32.736730-03:00"
 }
